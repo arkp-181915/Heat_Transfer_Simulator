@@ -16,7 +16,7 @@ from selection import selection_points_to_cell
 
 
 st.set_page_config(page_title="二維熱傳導模擬器", page_icon="🌡️", layout="wide")
-st.title("🌡️ 可自訂形狀與多熱源位置的二維熱傳導模擬器")
+st.title("🌡️ 二維熱傳導模擬器(可自訂形狀與多熱源位置)")
 st.write(
     "選擇材料形狀與物性，再直接用滑鼠點擊材料網格新增熱源；"
     "可以設定多個熱源，觀察不同位置的熱量如何擴散。"
@@ -188,7 +188,7 @@ def _geometry_picker_figure(grid, heaters: list[Heater]) -> tuple[go.Figure, np.
 
 with st.sidebar:
     st.header("1. 材料形狀")
-    shape = st.selectbox("選擇形狀", ["正方形", "長方形", "圓形", "L 形", "環形"])
+    shape = st.selectbox("選擇形狀", ["正方形", "圓形", "L 形", "環形"])
     if shape == "正方形":
         side_mm = st.number_input("邊長 (mm)", min_value=30.0, max_value=300.0, value=120.0, step=5.0)
         lx = ly = side_mm / 1000.0
