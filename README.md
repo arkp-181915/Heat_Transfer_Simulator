@@ -265,19 +265,20 @@ python -m streamlit run main.py
 | `analysis.py` | `final_statistics()`、`final_field_dataframe()`、`observation_dataframe()` | 統計溫度並整理 CSV 資料 | NumPy 統計、Pandas DataFrame |
 | `tests/` | 幾何、選點、求解器、視覺化測試 | 檢查主要功能與數值行為 | 自動化測試與基本驗證 |
 
-## 7. 執行成果展示（請加入本機實際截圖）
+## 7. 執行成果展示
 
-以下位置是繳交前應補上的**實際執行畫面**。請在自己的電腦啟動 v1.2.4，使用實際模擬結果截圖，將圖片放到 `docs/screenshots/`，並以相同檔名儲存。不要以示意圖取代實際結果。
+ - 主頁面以及操作設定
+<img width="1280" height="800" alt="01-home-and-settings" src="https://github.com/user-attachments/assets/05a59dbd-5717-4857-a8cc-022a60394095" />
 
-| 建議檔名 | 應展示的內容 |
-|---|---|
-| `01-home-and-settings.png` | 首頁、材料形狀、材料參數與熱源設定 |
-| `02-mouse-multiple-heaters.png` | 使用滑鼠新增至少兩個熱源，以及熱源列表 |
-| `03-temperature-animation.png` | 溫度分布動畫及共用色階 |
-| `04-temperature-curve-and-statistics.png` | 監測點溫度曲線、最高／最低／平均溫度及時間步長 |
-| `05-csv-export.png` | 下載的 CSV 或試算表開啟畫面 |
+ - 滑鼠點擊新增熱源位置
+<img width="1280" height="798" alt="02-mouse-multiple-heaters png" src="https://github.com/user-attachments/assets/c5a96249-1975-46eb-9f02-ff7afd2f2e04" />
 
-建議在展示材料比較時，保持形狀、尺寸、網格解析度、厚度、初始溫度、熱源位置與功率、加熱時間、邊界條件及色階相同，只改變材料參數。請在報告或影片中記錄實際顯示的數值，不要預先填入未執行的結果。
+ - 2D熱量傳遞溫度模擬之動畫
+<img width="1026" height="530" alt="03-temperature-animation" src="https://github.com/user-attachments/assets/544efa81-fbaa-4dfb-b37c-0305cc4cf3a3" />
+
+ - 溫度曲線及狀態圖
+<img width="995" height="586" alt="04-temperature-curve-and-statistics" src="https://github.com/user-attachments/assets/52deee7e-5ec4-4393-880a-ad499be98b3c" />
+
 
 ## 8. 測試與驗證
 
